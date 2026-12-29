@@ -1,0 +1,9 @@
+{
+  "name": "puente-qr",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Transferencia local de archivos entre Windows y el iPhone mediante QR.",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node ../tests/test.cjs" },
+  "dependencies": { "qrcode-terminal": "0.12.0", "yazl": "3.3.1" }
+}

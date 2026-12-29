@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f7fa;
+  color: #14253a;
+  font:
+    17px -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+main {
+  max-width: 540px;
+  margin: auto;
+  padding: 32px 22px 50px;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #006755;
+  font-size: 15px;
+  font-weight: 600;
+}
+h1 {
+  font-size: 27px;
+  letter-spacing: -0.65px;
+  margin: 22px 0 6px;
+  overflow-wrap: anywhere;
+}
+h2 {
+  font-size: 17px;
+  margin: 28px 0 3px;
+}
+small,
+p,
+footer {
+  color: #43566d;
+  line-height: 1.46;
+}
+small {
+  display: block;
+  font-size: 14px;
+}
+footer {
+  margin-top: 28px;
+  font-size: 14px;
+}
+img {
+  display: block;
+  max-width: 100%;
+  max-height: 48vh;
+  object-fit: contain;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+a,
+button {
+  color: #006e5c;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.primary {
+  width: 100%;
+  display: block;
+  text-align: center;
+  background: #006e5c;
+  color: white;
+  border: 0;
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 20px;
+}
+.pickers {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 10px;
+}
+.pickers button {
+  padding: 14px 4px;
+  margin-top: 8px;
+  font-size: 16px;
+}
+.pickers .secondary {
+  color: #00604e;
+  background: #dcefe9;
+}
+button:disabled {
+  opacity: 0.55;
+}
+#selection {
+  margin-top: 18px;
+  font-weight: 600;
+}
+p,
+#status {
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+strong {
+  color: #153449;
+}
+article {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid #8499aa50;
+}
+article > div {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+article b {
+  font-size: 16px;
+  font-weight: 500;
+}
+article a,
+article button {
+  padding: 12px 2px;
+  font-size: 15px;
+  background: transparent;
+  border: none;
+}
+article span {
+  font-size: 14px;
+  color: #08735d;
+}
+progress {
+  width: 100%;
+  height: 12px;
+  margin-top: 20px;
+  accent-color: #148572;
+}
+[hidden] {
+  display: none !important;
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #101a26;
+    color: #f7faff;
+  }
+  small,
+  p,
+  footer {
+    color: #bacadb;
+  }
+  strong {
+    color: white;
+  }
+  header,
+  a,
+  button,
+  article span {
+    color: #6fe1c4;
+  }
+  .primary {
+    background: #66e0c3;
+    color: #102c25;
+  }
+  .pickers .secondary {
+    color: #8af3da;
+    background: #203e43;
+  }
+}
